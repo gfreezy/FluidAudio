@@ -12,7 +12,7 @@ let package = Package(
     name: "FluidAudio",
     platforms: [
         .macOS(.v14),
-        .iOS(.v17),
+        .iOS(.v16),
         .visionOS(.v2),
     ],
     products: [
